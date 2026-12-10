@@ -1,5 +1,5 @@
 {
-    "updated": "2026-11-26T14:24:09Z",
+    "updated": "2026-12-10T10:28:16Z",
     "contactEmail": "gley.assets@gmail.com",
     "affiliateId": "1011l8QY4",
     "discordUrl": "https://discord.gg/7eSvKKW",
@@ -126,6 +126,25 @@
                 "label": "New Release 50% off",
                 "start": "",
                 "end": "2026-12-01T12:00:00Z"
+            }
+        },
+        {
+            "id": "parking-validator",
+            "name": "Parking Validator",
+            "description": "Know when cars, trucks, and trailers are parked correctly. Check that every corner is inside the space, the vehicle faces the right way and stays stopped, and each trailer is within the allowed angle.",
+            "iconUrl": "https://raw.githubusercontent.com/gleygames/about-feed/main/v1/icons/GleyParkingValidator-Icon-160x160.png",
+            "markerPackage": "com.gley.parking-validator",
+            "includes": [],
+            "latestVersion": "1.0.0",
+            "storeId": "442366",
+            "docsUrl": "https://gleygames.com/docs/parking-validator/",
+            "upgradeTo": "",
+            "showInCatalog": false,
+            "order": 6,
+            "sale": {
+                "label": "",
+                "start": "",
+                "end": ""
             }
         }
     ]
